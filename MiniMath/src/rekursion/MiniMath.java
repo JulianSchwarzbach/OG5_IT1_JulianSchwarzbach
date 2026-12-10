@@ -9,7 +9,12 @@ public class MiniMath {
 	 * @return n!
 	 */
 	public static int berechneFakultaet(int n){
-		return 0;
+		 if(n == 0){
+			    return 1;
+			  }
+			    else{
+			        return n * berechneFakultaet(n-1);
+		}
 	}
 	
 	/**
@@ -18,7 +23,12 @@ public class MiniMath {
 	 * @return 2^n 
 	 */
 	public static int berechneZweiHoch(int n){
-		return 0;
+		if (n == 0) {
+			return 1;
+		}
+		else {
+			return 2* berechneZweiHoch(n-1);
+		}
 	}
 	
 	/**
@@ -28,7 +38,11 @@ public class MiniMath {
 	 * @return Summe der Zahlen 1+2+...+(n-1)+n
 	 */
 	public static int berechneSumme(int n){
+		if (n == 0) {
 		return 0;
+		}
+		else
+			return n + berechneSumme(n-1);
 	}
 	
 }
